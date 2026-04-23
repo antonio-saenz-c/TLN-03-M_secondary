@@ -11,19 +11,19 @@ topology:
     CPE-HQ:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/CPE_HQ_cfg.partial
+      startup-config: setting/CPE-HQ.cfg
 
     SW-PISO1:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:L2-17.12.1
       type: l2
-      startup-config: configs/SW-PISO1_cfg.partial
+      startup-config: setting/SW-PISO1.cfg
 
     SW-PISO2:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:L2-17.12.1
       type: l2
-      startup-config: configs/SW-PISO2_cfg.partial
+      startup-config: setting/SW-PISO2.cfg
 
     PC1-VLAN10:
       kind: linux
@@ -64,22 +64,22 @@ topology:
     M1:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/M1_cfg.partial
+      #startup-config: setting/M1.cfg
 
     M2:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/M2_cfg.partial
+      #startup-config: setting/M2.cfg
 
     M3:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/M3_cfg.partial
+      #startup-config: setting/M3.cfg
 
     M4:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/M4_cfg.partial
+      #startup-config: setting/M4.cfg
 
     #########################################
     #    Branch Office (Oficina Remota)
@@ -88,19 +88,19 @@ topology:
     CPE-BRANCH:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/CPE_BRANCH_cfg.partial
+      startup-config: setting/CPE-BRANCH.cfg
 
     SW-R-PISO1:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:L2-17.12.1
       type: l2
-      startup-config: configs/SW-R-PISO1_cfg.partial
+      startup-config: setting/SW-R-PISO1.cfg
 
     SW-R-PISO2:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:L2-17.12.1
       type: l2
-      startup-config: configs/SW-R-PISO2_cfg.partial
+      startup-config: setting/SW-R-PISO2.cfg
 
     PC1-R-VLAN5:
       kind: linux
@@ -141,27 +141,27 @@ topology:
     C1:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/C1_cfg.partial
+      #startup-config: setting/C1.cfg
 
     C2:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/C2_cfg.partial
+      #startup-config: setting/C2.cfg
 
     C3:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/C3_cfg.partial
+      #startup-config: setting/C3.cfg
 
     C4:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/C4_cfg.partial
+      #startup-config: setting/C4.cfg
 
     C5:
       kind: cisco_iol
       image: vrnetlab/cisco_iol:17.12.1
-      startup-config: configs/C5_cfg.partial
+      #startup-config: setting/C5.cfg
 
   links:
     #########################################

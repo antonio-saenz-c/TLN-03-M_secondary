@@ -1,0 +1,188 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "CPE-HQ",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 100,
+        "y": 160
+      }
+    },
+    {
+      "id": "SW-PISO1",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": -80,
+        "y": 160
+      }
+    },
+    {
+      "id": "SW-PISO2",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": -80,
+        "y": 0
+      }
+    },
+    {
+      "id": "M1",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 440,
+        "y": 160
+      }
+    },
+    {
+      "id": "M2",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 620,
+        "y": 0
+      }
+    },
+    {
+      "id": "M3",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 620,
+        "y": 320
+      }
+    },
+    {
+      "id": "M4",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 800,
+        "y": 160
+      }
+    },
+    {
+      "id": "CPE-BRANCH",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1760,
+        "y": 160
+      }
+    },
+    {
+      "id": "SW-R-PISO1",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1960,
+        "y": 160
+      }
+    },
+    {
+      "id": "SW-R-PISO2",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1960,
+        "y": 20
+      }
+    },
+    {
+      "id": "C1",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1420,
+        "y": 160
+      }
+    },
+    {
+      "id": "C2",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1220,
+        "y": 0
+      }
+    },
+    {
+      "id": "C3",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1000,
+        "y": 0
+      }
+    },
+    {
+      "id": "C4",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1000,
+        "y": 320
+      }
+    },
+    {
+      "id": "C5",
+      "interfacePattern": "e0/{n}",
+      "position": {
+        "x": 1220,
+        "y": 320
+      }
+    },
+    {
+      "id": "PC1-VLAN10",
+      "position": {
+        "x": -240,
+        "y": 160
+      }
+    },
+    {
+      "id": "PC2-VLAN10",
+      "position": {
+        "x": -80,
+        "y": 320
+      }
+    },
+    {
+      "id": "PC3-VLAN20",
+      "position": {
+        "x": -240,
+        "y": -180
+      }
+    },
+    {
+      "id": "PC4-VLAN20",
+      "position": {
+        "x": -240,
+        "y": 0
+      }
+    },
+    {
+      "id": "PC1-R-VLAN5",
+      "position": {
+        "x": 2160,
+        "y": 160
+      }
+    },
+    {
+      "id": "PC2-R-VLAN5",
+      "position": {
+        "x": 1960,
+        "y": 360
+      }
+    },
+    {
+      "id": "PC3-R-VLAN15",
+      "position": {
+        "x": 2160,
+        "y": -160
+      }
+    },
+    {
+      "id": "PC4-R-VLAN15",
+      "position": {
+        "x": 2160,
+        "y": 20
+      }
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}
